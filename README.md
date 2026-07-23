@@ -20,3 +20,14 @@ This repository contains my weekly database design and SQL development exercises
   * `trainees` – Tracks trainee demographic data across South African provinces.
   * `enrolments` – Connects trainees to courses with program status constraints.
 * **Key Skills Applied:** DDL table design, 3NF normalisation, PRIMARY and FOREIGN KEY constraints, multi-row data insertion, and data verification scripts.
+
+### Exercise 02: Querying, Sorting, and Filtering Data
+* **Database Name:** `edutrack_sa`
+* **Description:** Executed complex data queries to generate administrative reports for EduTrack SA by sorting, restricting, filtering, and summarizing data.
+* **Key Skills Applied:** 
+  * Sorting data using `ORDER BY` in ascending and descending order.
+  * Restricting row counts using `LIMIT` and `OFFSET`.
+  * Filtering string patterns with `WHERE` and `LIKE` wildcards (`%` and `_`).
+  * Aggregating summary data using `COUNT`, `SUM`, `AVG`, `MIN`, and `MAX`.
+  * Grouping and filtering grouped summary sets using `GROUP BY` and `HAVING`.
+* **File Submitted:** `week1_mysql_ex02_Iviwe.sql`
